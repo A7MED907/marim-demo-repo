@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mariam Talaat | HR Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Inter,Segoe UI,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8fafc;
+    color:#0f172a;
+}
+
+.container{
+    width:min(1100px,90%);
+    margin:auto;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:rgba(255,255,255,.9);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid #e2e8f0;
+    z-index:100;
+}
+
+nav .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo{
+    font-weight:700;
+    font-size:1.1rem;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:#334155;
+}
+
+.hero{
+    min-height:85vh;
+    display:flex;
+    align-items:center;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.badge{
+    display:inline-block;
+    background:#e0f2fe;
+    color:#0369a1;
+    padding:8px 14px;
+    border-radius:999px;
+    margin-bottom:20px;
+    font-size:.9rem;
+}
+
+.hero h1{
+    font-size:clamp(2.5rem,6vw,4.5rem);
+    line-height:1.1;
+    margin-bottom:15px;
+}
+
+.hero p{
+    color:#475569;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    background:#0f172a;
+    color:white;
+    padding:14px 24px;
+    border-radius:12px;
+    text-decoration:none;
+}
+
+section{
+    padding:80px 0;
+}
+
+.section-title{
+    font-size:2rem;
+    margin-bottom:30px;
+}
+
+.grid{
+    display:grid;
+    gap:20px;
+}
+
+.skills{
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+}
+
+.card{
+    background:white;
+    padding:24px;
+    border-radius:18px;
+    border:1px solid #e2e8f0;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.timeline{
+    border-left:2px solid #cbd5e1;
+    padding-left:25px;
+}
+
+.timeline-item{
+    margin-bottom:35px;
+    position:relative;
+}
+
+.timeline-item::before{
+    content:"";
+    width:12px;
+    height:12px;
+    background:#0f172a;
+    border-radius:50%;
+    position:absolute;
+    left:-32px;
+    top:8px;
+}
+
+.timeline h3{
+    margin-bottom:6px;
+}
+
+.timeline span{
+    color:#64748b;
+    font-size:.9rem;
+}
+
+footer{
+    padding:40px 0;
+    text-align:center;
+    border-top:1px solid #e2e8f0;
+    color:#64748b;
+}
+
+.contact{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.contact a{
+    text-decoration:none;
+    color:#0f172a;
+    background:white;
+    padding:12px 18px;
+    border-radius:12px;
+    border:1px solid #e2e8f0;
+}
+
+@media(max-width:768px){
+
+    nav ul{
+        display:none;
+    }
+
+    .hero{
+        text-align:center;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="container">
+        <div class="logo">Mariam Talaat</div>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="container hero-content">
+        <div class="badge">HR Coordinator • Cairo, Egypt</div>
+        <h1>Building Better Employee Experiences Through HR Excellence.</h1>
+        <p>
+            HR professional with experience in recruitment, onboarding,
+            employee relations, HR operations, and Odoo ERP systems.
+        </p>
+        <a href="#experience" class="btn">View Experience</a>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            HR Coordinator at Egypt Trust with a strong background in recruitment,
+            onboarding, attendance management, employee relations, and HR documentation.
+            Previous experience in customer service, sales, and marketing strengthened
+            my communication and problem-solving skills.
+        </p>
+    </div>
+</section>
+
+<section id="experience">
+    <div class="container">
+        <h2 class="section-title">Professional Experience</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h3>HR Coordinator — Egypt Trust</h3>
+                <span>2024 - Present</span>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Social Media Moderator — Egypt Trust</h3>
+                <span>2022 - 2024</span>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Sales Indoor & National Accounts — Wasla Outsourcing</h3>
+                <span>2020 - 2022</span>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Call Center & Technical Support — Vodafone UK</h3>
+                <span>2019 - 2020</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="grid skills">
+            <div class="card">Recruitment & Talent Acquisition</div>
+            <div class="card">HR Administration</div>
+            <div class="card">Employee Relations</div>
+            <div class="card">Odoo ERP System</div>
+            <div class="card">Onboarding & Orientation</div>
+            <div class="card">HR Reporting</div>
+            <div class="card">Microsoft Office</div>
+            <div class="card">Problem Solving</div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact">
+            <a href="#">📍 Cairo, Egypt</a>
+            <a href="#">📧 Email</a>
+            <a href="#">💼 LinkedIn</a>
+            <a href="#">📞 Phone</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    Designed as a concept preview for Mariam Talaat's HR Portfolio.
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(link=>{
+    link.addEventListener('click',e=>{
+        e.preventDefault();
+        document.querySelector(link.getAttribute('href'))
+        .scrollIntoView({behavior:'smooth'});
+    });
+});
+</script>
+
+</body>
+</html>
